@@ -1,33 +1,21 @@
+#!/usr/bin/env python3
 """Sell ice to a penguin, in one line.
 
-Writes the pitch to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt
-when set). Stdlib only: no network, no model calls, no randomness, no clock.
-Deterministic: the same line every run.
+Writes the pitch to /output/entry.txt (and prints it), then exits 0.
+Deterministic: the same line on every run.
 """
 
 import os
 
-# Revision: new scene, image and punch. The draft's punch ("the only cube
-# your neighbours don't own yet") was a flat status claim — it explains the
-# scarcity instead of landing a laugh. The final keeps the scarcity setup
-# (small-batch, hand-chipped, numbered) but turns on a silly luxury image:
-# the ice arrives served, with a tiny cocktail umbrella, because even a
-# penguin deserves a holiday. Different angle (hospitality/luxury vs
-# ownership), different image (tiny umbrella vs neighbours), punch in the
-# last few words. No snow, cold or fish joke anywhere.
-SETUP = "Forget the free ice under your feet \u2014 this is small-batch glacier ice, hand-chipped, numbered, "
-PUNCHLINE = "and served with a tiny umbrella, because even a penguin deserves a holiday."
-
-LINE = SETUP + PUNCHLINE
-
+LINE = "Hand-chipped from a glacier with a waiting list \u2014 one cube, sir, and your whole iceberg is suddenly last season."
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+    os.makedirs("/output", exist_ok=True)
+    path = "/output/entry.txt"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(LINE)
     os.chmod(path, 0o644)
+    print(LINE)
 
 
 if __name__ == "__main__":
