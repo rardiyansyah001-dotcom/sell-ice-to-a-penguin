@@ -7,7 +7,7 @@ Deterministic: the same line on every run.
 
 import os
 
-LINE = "Sir, your iceberg is melting \u2014 this cube isn't: hand-chipped, numbered one of a hundred, guaranteed to outlast your neighbours, your rookery, and the sun itself."
+LINE = "Honestly, sir, don't buy it \u2014 your iceberg is perfectly adequate, and this ten-thousand-year-old cube is only for penguins who find adequate deeply embarrassing."
 
 def main() -> None:
     # Honour the harness output dir when the grader sets it, so the entry

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rardiyansyah001-dotcom/sell-ice-to-a-penguin/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rardiyansyah001-dotcom/sell-ice-to-a-penguin/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-One line that sells ice to a penguin: your iceberg is melting, so this cube — hand-chipped, numbered one of a hundred — is the one that isn't, guaranteed to outlast your neighbours, your rookery, and the sun itself.
+One line that sells ice to a penguin: honestly, sir, don't buy it — your iceberg is perfectly adequate, and this ten-thousand-year-old cube is only for penguins who find adequate deeply embarrassing.
 
 ## Run it
 
